@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Words - Account & Data Management</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .logo {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        h1 {
+            color: #fff;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #888;
+            font-size: 16px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .card h2 {
+            color: #fff;
+            font-size: 20px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .card.danger {
+            border-color: rgba(239, 68, 68, 0.3);
+        }
+        .card.danger h2 {
+            color: #ef4444;
+        }
+        .steps {
+            counter-reset: step;
+            list-style: none;
+        }
+        .steps li {
+            counter-increment: step;
+            padding: 12px 0;
+            padding-left: 50px;
+            position: relative;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .steps li:last-child {
+            border-bottom: none;
+        }
+        .steps li::before {
+            content: counter(step);
+            position: absolute;
+            left: 0;
+            top: 12px;
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+            color: #fff;
+        }
+        .data-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+            margin-top: 16px;
+        }
+        .data-item {
+            background: rgba(239, 68, 68, 0.1);
+            padding: 12px 16px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .data-item.kept {
+            background: rgba(34, 197, 94, 0.1);
+        }
+        .warning {
+            background: rgba(251, 191, 36, 0.1);
+            border: 1px solid rgba(251, 191, 36, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .warning-title {
+            color: #fbbf24;
+            font-weight: bold;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .contact {
+            text-align: center;
+            margin-top: 40px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 16px;
+        }
+        .contact a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        .contact a:hover {
+            text-decoration: underline;
+        }
+        .languages {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        .lang-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .lang-btn:hover, .lang-btn.active {
+            background: rgba(102, 126, 234, 0.5);
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">📚</div>
+            <h1>Learning Words</h1>
+            <p class="subtitle">Account & Data Management</p>
+        </div>
+
+        <div class="card danger">
+            <h2>🗑️ Delete Your Account</h2>
+            <p>To permanently delete your account and all associated data, follow these steps in the app:</p>
+
+            <ol class="steps">
+                <li>Open the <strong>Learning Words</strong> app</li>
+                <li>Tap the <strong>Profile</strong> tab at the bottom</li>
+                <li>Make sure you're on the <strong>Stats</strong> section</li>
+                <li>Scroll down to find <strong>"Danger Zone"</strong></li>
+                <li>Tap <strong>"Delete Account"</strong></li>
+                <li>Read the warning and tap <strong>"Yes, Delete"</strong> to confirm</li>
+            </ol>
+
+            <div class="warning">
+                <div class="warning-title">⚠️ Important</div>
+                <p>Account deletion is <strong>permanent and cannot be undone</strong>. Make sure you want to proceed before confirming.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📋 What Data Gets Deleted</h2>
+            <p>When you delete your account, the following data is permanently removed:</p>
+
+            <div class="data-list">
+                <div class="data-item">👤 Profile information</div>
+                <div class="data-item">📧 Email address</div>
+                <div class="data-item">📊 Learning statistics</div>
+                <div class="data-item">⭐ XP and achievements</div>
+                <div class="data-item">🔥 Streak history</div>
+                <div class="data-item">👥 Friends list</div>
+                <div class="data-item">📨 Friend requests</div>
+                <div class="data-item">📝 Custom lessons</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>⏱️ Data Retention</h2>
+            <p>Your data is deleted <strong>immediately</strong> upon confirmation. There is no retention period - once deleted, your data cannot be recovered.</p>
+        </div>
+
+        <div class="contact">
+            <h2>Need Help?</h2>
+            <p>If you cannot access the app or have questions about your data, contact us:</p>
+            <p style="margin-top: 12px; font-size: 18px;">
+                <a href="mailto:support@learningwords.app">support@learningwords.app</a>
+            </p>
+        </div>
+
+        <footer>
+            <p>© 2024 Learning Words. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
